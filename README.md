@@ -2,14 +2,14 @@
 
 [![Free LLM APIs](https://computeradar.tech/badge/free-llms.svg)](https://computeradar.tech/free-llms)
 
-> Auto-updated every 6 hours from [ComputeRadar](https://computeradar.tech) · Last sync: **2026-12-22 00:04 UTC** · Tracking **488** LLM APIs & **50** GPU offers.
+> Auto-updated every 6 hours from [ComputeRadar](https://computeradar.tech) · Last sync: **2026-12-22 13:30 UTC** · Tracking **489** LLM APIs & **50** GPU offers.
 
 - Web tracker & token calculator: **https://computeradar.tech**
 - Instant Telegram alerts channel: **https://t.me/compute_radar**
 - Free self-serve alert bot: **https://t.me/compute_radar_bot**
 - Free JSON API: `https://computeradar.tech/api/v1/free-llms`
 
-## Free LLM APIs (18 Live, $0 Input / $0 Output)
+## Free LLM APIs (19 Live, $0 Input / $0 Output)
 
 | Model | API Model ID | Context | Open Weight |
 | --- | --- | ---: | :---: |
@@ -19,6 +19,7 @@
 | [Z.ai: GLM 5.3 (free)](https://computeradar.tech/llm/z-ai-glm-5-3-free) | `z-ai/glm-5.3:free` | 1.0M | Yes |
 | [Google: Lyria 3 Pro Preview](https://computeradar.tech/llm/google-lyria-3-pro-preview) | `google/lyria-3-pro-preview` | 1.0M | No |
 | [Google: Lyria 3 Clip Preview](https://computeradar.tech/llm/google-lyria-3-clip-preview) | `google/lyria-3-clip-preview` | 1.0M | No |
+| [Particle AI: Particle-1 (free)](https://computeradar.tech/llm/particle-ai-particle-1-free) | `particle-ai/particle-1:free` | 1.0M | No |
 | [ScaleDown: Toolcall (free)](https://computeradar.tech/llm/scaledown-toolcall-free) | `scaledown/toolcall:free` | 1.0M | No |
 | [NVIDIA: Nemotron 3.5 Super VL (free)](https://computeradar.tech/llm/nvidia-nemotron-3-5-super-vl-free) | `nvidia/nemotron-3.5-super-vl:free` | 1.0M | Yes |
 | [NVIDIA: Nemotron 3.5 Lightning (free)](https://computeradar.tech/llm/nvidia-nemotron-3-5-lightning-free) | `nvidia/nemotron-3.5-lightning:free` | 1.0M | Yes |
