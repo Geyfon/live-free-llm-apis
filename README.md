@@ -2,7 +2,7 @@
 
 [![Free LLM APIs](https://computeradar.tech/badge/free-llms.svg)](https://computeradar.tech/free-llms)
 
-> Auto-updated every 6 hours from [ComputeRadar](https://computeradar.tech) · Last sync: **2026-12-27 04:26 UTC** · Tracking **502** LLM APIs & **50** GPU offers.
+> Auto-updated every 6 hours from [ComputeRadar](https://computeradar.tech) · Last sync: **2026-12-27 12:42 UTC** · Tracking **503** LLM APIs & **50** GPU offers.
 
 - Web tracker & token calculator: **https://computeradar.tech**
 - Instant Telegram alerts channel: **https://t.me/compute_radar**
